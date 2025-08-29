@@ -236,3 +236,5 @@ def download(fname):
 if __name__ == "__main__":
     # Local dev
     app.run(host="0.0.0.0", port=5000, debug=True)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=8000)
